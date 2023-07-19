@@ -17,6 +17,8 @@
 **Sample Request**
 ```html
 http://service.stampromo.net/api/store/products?color=1
+http://service.stampromo.net/api/store/products?color=1&page=2
+http://service.stampromo.net/api/store/products?search=text&page=1
 ```
 
 **Sample Response**
