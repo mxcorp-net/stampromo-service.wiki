@@ -1,6 +1,6 @@
 # Get Products
 **Functional Overview**
-* ...
+* This endpoint brings back all the products that match the filters
 
 **Base URL**
 * Dev: /store/products
@@ -45,7 +45,7 @@ http://service.stampromo.net/api/store/products?color=1
 
 # Product Details
 **Functional Overview**
-* ...
+* This endpoint brings the details of a specific product
 
 **Base URL**
 * Dev: /store/products/{id}
