@@ -23,6 +23,8 @@ http://service.stampromo.net/api/store/products?search=text&page=1
 
 **Sample Response**
 ```json
+faltan definciones 
+
 [
 	{
 		"id": 3,
@@ -47,19 +49,19 @@ http://service.stampromo.net/api/store/products?search=text&page=1
 
 # Product Details
 **Functional Overview**
-* This endpoint brings the details of a specific product
+> This endpoint brings the details of a specific product
 
 **Base URL**
-* Dev: /store/products/{id}
-* Stg:
-* Prd: http://service.stampromo.net/api/store/products/{id}
+> **Dev**: /store/products/{id} \
+> **Stg**: \
+> **Prd**: http://service.stampromo.net/api/store/products/{id}
 
 **Specifications**
-* Method: GET
-* Patter: ASYNC
-* Security: JWT TOKEN
-* Request Content-Type: JSON
-* Response Content-Type: JSON
+> **Method**: GET \
+> **Patter**: ASYNC \
+> **Security**: JWT TOKEN \
+> **Request Content-Type**: JSON \
+> **Response Content-Type**: JSON
 
 **Sample Request**
 ```html
