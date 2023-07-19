@@ -1,1 +1,1 @@
-mxcorp.net | Stampromo Project (stampromo.net)
+mxcorp.net | Stampromo Project ([stampromo.net](http://stampromo.net))
