@@ -1,5 +1,4 @@
-# Products
-## Get Products
+# Get Products
 **Functional Overview**
 * ...
 
