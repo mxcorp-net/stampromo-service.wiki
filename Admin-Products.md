@@ -7,7 +7,7 @@
 **Base URL**
 > **Dev**: /admin/products \
 > **Stg**: \
-> `Prd`: http://service.stampromo.net/api/admin/products
+> **Prd**: http://service.stampromo.net/api/admin/products
 
 **Specifications**
 > **Method**: GET \
