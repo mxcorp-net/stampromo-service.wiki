@@ -1,0 +1,45 @@
+# Products
+## Get Products
+**Functional Overview**
+* ...
+
+**Base URL**
+* Dev: /store/products
+* Stg:
+* Prd: http://service.stampromo.net/api/store/products
+
+**Specifications**
+* Method: GET
+* Patter: ASYNC
+* Security: JWT TOKEN
+* Request Content-Type: JSON
+* Response Content-Type: JSON
+
+**Sample Request**
+```html
+http://service.stampromo.net/api/store/products?color=1
+```
+
+**Sample Response**
+```json
+[
+	{
+		"id": 3,
+		"name": "Product Test 1",
+		"description": "producto de prueba 1",
+		"provider_id": 1,
+		"provider": "TestProvider",
+		"family_id": 1,
+		"family": "TestFamily"
+	},
+	{
+		"id": 3,
+		"name": "Product Test 1",
+		"description": "producto de prueba 1",
+		"provider_id": 1,
+		"provider": "TestProvider",
+		"family_id": 1,
+		"family": "TestFamily"
+	},
+]
+```
