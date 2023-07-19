@@ -1,5 +1,3 @@
-# Authentication API
-
 ### User Login
 **Functional Overview**
 This Endpoint allows the user to authenticate using their email and password
