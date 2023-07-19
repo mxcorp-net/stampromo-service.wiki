@@ -1,18 +1,18 @@
 # Get Products
 **Functional Overview**
-* This endpoint brings back all the products that match the filters
+> This endpoint brings back all the products that match the filters
 
 **Base URL**
-* Dev: /store/products
-* Stg:
-* Prd: http://service.stampromo.net/api/store/products
+>  **Dev**: /store/products \
+>  **Stg**: \
+>  **Prd**: http://service.stampromo.net/api/store/products
 
 **Specifications**
-* Method: GET
-* Patter: ASYNC
-* Security: JWT TOKEN
-* Request Content-Type: JSON
-* Response Content-Type: JSON
+> **Method**: GET \
+> **Patter**: ASYNC \
+> **Security**: JWT TOKEN \
+> **Request Content-Type**: JSON \
+> **Response Content-Type**: JSON
 
 **Sample Request**
 ```html
