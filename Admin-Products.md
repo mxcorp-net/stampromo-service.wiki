@@ -1,6 +1,6 @@
 # Get Products
 **Functional Overview** \
-<span style="color:red">ACCESS ONLY BY ADMIN USERS</span>
+<span style="color:red">**ACCESS ONLY BY ADMIN USERS**</span>
 
 > This endpoint brinks back all the products match with filters 
 
