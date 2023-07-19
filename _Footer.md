@@ -1,1 +1,1 @@
-mxcorp.net | ([Stampromo Project](https://github.com/orgs/mxcorp-net/projects/3)) ([stampromo.net](http://stampromo.net))
+mxcorp.net | [Stampromo Project](https://github.com/orgs/mxcorp-net/projects/3) | [stampromo.net](http://stampromo.net)
