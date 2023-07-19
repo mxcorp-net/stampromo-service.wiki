@@ -10,10 +10,10 @@
 > `Prd`: http://service.stampromo.net/api/admin/products
 
 **Specifications**
-> **Method**: GET
-> **Patter**: ASYNC
-> **Security**: JWT TOKEN
-> **Request Content-Type**: JSON
+> **Method**: GET \
+> **Patter**: ASYNC \
+> **Security**: JWT TOKEN \
+> **Request Content-Type**: JSON \
 > **Response Content-Type**: JSON
 
 **Sample Request**
